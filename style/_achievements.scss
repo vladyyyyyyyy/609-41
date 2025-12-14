@@ -1,0 +1,48 @@
+.achievements {
+    padding: 60px 0;
+    margin: 50px 0;
+    background-color: $light;
+}
+
+.achievements__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    @media (max-width : $breakpoint-xl) {
+        gap: 20px;
+    }
+
+    @media (max-width : $breakpoint-lg) {
+        flex-direction: column;
+        gap: 40;
+    } 
+}
+
+.achievements__content-header {
+    p {
+        color: $dark;
+    }
+
+    @media (max-width : $breakpoint-lg) {
+        text-align: center;
+    } 
+}
+
+.achievements__content-group {
+    display: grid;
+    grid-template-columns: repeat(2, 270px);
+    column-gap: 24px;
+    row-gap: 40px;
+
+    @media (max-width : $breakpoint-lg) {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 60;
+    } 
+}
+
+.achievements__item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
